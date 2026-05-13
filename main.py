@@ -1,5 +1,5 @@
-import code1
-import helpers2
+import functions.code1 as code1
+import helpers.helpers2 as helpers2
 
 print("starting app")
 
